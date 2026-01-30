@@ -1,0 +1,78 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f4f9fd;
+    color: #333;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background: linear-gradient(to right, #1e88e5, #42a5f5);
+    color: white;
+}
+
+.hero h1 {
+    font-size: 40px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin: 20px 0;
+}
+
+.btn {
+    padding: 12px 30px;
+    background: white;
+    color: #1e88e5;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+}
+
+/* BIOMARKERS */
+.biomarkers {
+    padding: 50px;
+    text-align: center;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    width: 200px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* SCORE */
+.score {
+    background: #e3f2fd;
+    padding: 50px;
+    text-align: center;
+}
+
+.score-box {
+    margin: 20px auto;
+    width: 200px;
+    padding: 20px;
+    font-size: 28px;
+    background: white;
+    border-radius: 10px;
+    color: #1e88e5;
+}
+
+/* DISCLAIMER */
+.disclaimer {
+    padding: 20px;
+    text-align: center;
+    font-size: 14px;
+    background: #fafafa;
+}

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Parkinson's Detection</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <h1>Early Parkinson’s Detection Using Multimodal AI</h1>
+        <p>
+            Analyze multiple biomarkers like speech, movement, and handwriting
+            to estimate Parkinson’s likelihood.
+        </p>
+        <a href="/check" class="btn">Check Parkinson’s Risk</a>
+    </section>
+
+    <!-- BIOMARKERS SECTION -->
+    <section class="biomarkers">
+        <h2>Multimodal Biomarkers</h2>
+        <div class="cards">
+            <div class="card">Speech Analysis</div>
+            <div class="card">Handwriting & Tremor</div>
+            <div class="card">Gait & Movement</div>
+            <div class="card">Cognitive Signals</div>
+        </div>
+    </section>
+
+    <!-- SCORE SECTION -->
+    <section class="score">
+        <h2>Likelihood Score</h2>
+        <p>
+            Our AI model generates a score indicating how closely
+            your biomarkers align with Parkinson’s patterns.
+        </p>
+        <div class="score-box">0 – 100%</div>
+    </section>
+
+    <!-- DISCLAIMER -->
+    <section class="disclaimer">
+        <p>
+            ⚠️ This system is not a medical diagnosis.
+            It is a decision-support tool to assist clinicians and researchers.
+        </p>
+    </section>
+
+</body>
+</html>
